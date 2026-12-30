@@ -1,0 +1,33 @@
+body{
+    background-color: black;
+}
+
+h1{
+    letter-spacing: 10px;
+    font-size: 100px;
+}
+
+header{
+    background: linear-gradient(transparent,black), url(./media/cinema-lover-s-sanctuary-stockcake.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+ul{
+    list-style-type: none;
+}
+
+.fcustom{
+    height: 200px;
+}
+
+@media screen and (max-widht: 680px) {
+    h1{
+        font-size: 70px;
+    }
+
+    .flist{
+        justify-content: start !important;
+    }
+    
+}

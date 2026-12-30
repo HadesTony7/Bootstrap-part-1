@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <!--Css-->
+<link rel="stylesheet" href="./cinema.css">
+
+</head>
+  <body>
+
+
+    <!--Navbar-->
+    <nav class="navbar navbar-expand-lg bg-black position-fixed top-0 w-100 z-3">
+  <div class="container-fluid">
+    <a class="navbar-brand text-warning" href="#">My Cinema</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active text-white" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#">Chi Siamo</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#">Contatti</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<header class="container-fluid">
+
+    <div class="row vh-100 justify-content-center align-items-center">
+
+    <div class="col-12">
+
+    <h1 class="text-warning text-center">My Cinema</h1>
+
+    </div>
+
+    </div>
+
+</header>
+
+
+
+<!--section 3 film-->
+
+<section class="container">
+<div class="row justify-content-center ">
+    <div class="col-12 text-warning text-center my-3">
+        <h2>I FILM MIGLIORI</h2>
+    </div>
+
+    <div class="col-12 col-md-3 my-2 d-flex justify-content-center">
+        <div class="card" style="width: 18rem;">
+            <a href="https://www.rottentomatoes.com/m/harry_potter_and_the_sorcerers_stone" target="_blank">
+
+  <img src="./media/HarryPotter.jpg" class="card-img-top" alt="Immagine Harry Potter">
+
+            </a>
+
+  <div class="card-body">
+    <p class="card-text">Orfano trattato freddamente dagli zii Dursley, a undici anni Harry scopre 
+                di essere un mago famoso per essere sopravvissuto all'attacco di Lord Voldemort.</p>
+  </div>
+</div>
+</div>
+
+<div class="col-12 col-md-3 my-2 d-flex justify-content-center">
+        <div class="card" style="width: 18rem;">
+
+            <a href="https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping" target="_blank">
+
+  <img src="./media/HungerGames.jpg" class="card-img-top" alt="Immagine Hunger Games">
+
+  </a>
+
+  <div class="card-body">
+    <p class="card-text">Ambientato 24 anni prima degli eventi di Hunger Games, il film ripercorre 
+               la mattina della mietitura dei Cinquantesimi Hunger Games, noti come la seconda 
+               Edizione della Memoria.</p>
+  </div>
+</div>
+</div>
+
+
+<div class="col-12 col-md-3 my-2 d-flex justify-content-center">
+        <div class="card" style="width: 18rem;">
+
+            <a href="https://www.rottentomatoes.com/m/wonder_woman_2017" target="_blank">
+
+  <img src="./media/WonderWoman.jpg" class="card-img-top" alt="Immagine Wonder Woman">
+
+  </a>
+
+  <div class="card-body">
+    <p class="card-text">Cresciuta sull'isola protetta di Themyscira come guerriera amazzone, Diana 
+                lascia casa dopo il naufragio di un pilota americano per fermare la Prima guerra 
+                mondiale — che crede orchestrata dal dio Ares — scoprendo così i propri poteri 
+                e il suo destino.</p>
+  </div>
+</div>
+</div>
+</div>
+
+</section>
+
+
+
+<!--Form-->
+
+<section class="container">
+    <div class="row justify-content-center">
+        <div class="col-12 text-warning text-center my-5">
+            <h3>Lavora con noi</h3>
+        </div>
+        <div class="col-12 col-md-4 ">
+            <form class="border border-warning bg-dark rounded-4 p-3">
+  <div class="mb-3 text-white">
+    <label for="exampleInputEmail1" class="form-label">Email address</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text text-white">We'll never share your email with anyone else.</div>
+  </div>
+  <div class="mb-3 text-white">
+    <label for="exampleInputPassword1" class="form-label">Password</label>
+    <input type="password" class="form-control" id="exampleInputPassword1">
+  </div>
+  <div class="mb-3 form-check text-white">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Check me out</label>
+  </div>
+  <button type="button" class="btn btn-outline-warning" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Premimi
+</button>
+</form>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- Modale -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Avviso</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Sito creato da Anatolio Bakanov, la richiesta sta processando. Fare troppi click fa male alle dita :).
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Chiudimi</button>
+        <button type="button" class="btn btn-primary">Salva
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!--Footer-->
+<footer>
+    <div class="row text-white justify-content-center bg-secondary fcustom mt-5 align-items-center">
+        <div class="col-12 col-md-2">
+            <p>
+                Un angolo dedicato ai film che ho amato e che hanno lasciato un segno alla mia crescita.
+            </p>
+        </div>
+        <div class="col-12 col-md-2 flist">
+             <ul>
+            <li>P.IVA 36270380482</li>
+            <li>Blog gestito da: Anatolio Bakanov</li>
+            <li><i class="bi bi-instagram"></i>
+                <a href="https://www.instagram.com/" target="_blank" class="link-light">
+
+            Instagram
+
+                </a>
+            </li>
+        </ul>
+    </div>
+       
+    </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  
+</body>
+</html>
